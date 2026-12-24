@@ -1,86 +1,15 @@
-<!-- ====== HEADER BANNER ====== -->
-<div align="center">
-  <img src="https://github.com/zedparsa/ZedParsa/blob/main/Hello%20Friend.jpg" alt="Banner" width="1000" />
-</div>
+<img src="https://raw.githubusercontent.com/zedparsa/zed/main/assets/mark.svg" width="62" alt="ZED" />
 
-```c
-#include <hope.h>
+# Parsa
 
-int main()
-{
-    while(work == interest){
-        work_hard;
-    }
-    return parsa_karimian;
-}
-```
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=16&duration=4000&pause=1750&color=60A3BC&center=true&vCenter=true&width=1100&lines=Imagination+is+more+important+than+knowledge+<Einstein>;Machines+can+think+<Turing>;The+present+is+theirs+the+future+is+mine+<Tesla>;The+quieter+you+become+the+more+you+are+able+to+hear+<Mitnick>;Hackers+are+today's+explorers+<Shimomura>;Security+is+a+process+not+a+product+<Schneier>;The+moving+finger+writes+and+having+writ+moves+on+<Khayyam>;A+body+without+knowledge+is+like+a+lantern+without+light+<Avicenna>;Medicine+is+for+the+people+not+for+the+scholars+<Razi>;Understanding+is+the+key+to+passion+<ZedParsa>" />
-</p>
+Computer Engineering student at Fasa University. I’m interested in the mathematics behind computer systems and the assumptions that make networks work.
 
+I’m currently studying algorithm design and packet forwarding. One question connects the two for me. When a router has several choices, what exactly is it minimizing?
 
-<!-- Divider -->
-<p align="center"><sub>█▓▒░░░░░░░░░░░░░░░░░░░░░░░▒▓█</sub></p>
+### ZED · Documenting the engineer I’m becoming
 
-<!-- === ROW 1: Stats + Focus (equal width, navy accents) === -->
-<p align="center">
-<br clear="both"/>
-  <img width="430" src="https://img.shields.io/badge/FOCUS-Network%20%E2%86%92%20Linux%20%E2%86%92%20Security-1e1e1e?style=for-the-badge&labelColor=0a3d62&logo=kalilinux&logoColor=60A3BC&color=0a3d62" />
-</p>
-<!-- Roadmap -->
+[Engineering notebook](https://github.com/zedparsa/zed) · [Study atlas](https://github.com/zedparsa/zed/blob/main/atlas/README.md) · [Written notes](https://github.com/zedparsa/zed/blob/main/INDEX.md)
 
-<!-- Divider -->
-<p align="center"><sub>█▓▒░░░░░░░░░░░░░░░░░░░░░░░▒▓█</sub></p>
+I use ZED to connect mathematical arguments, implementation details and reproducible observations. My longer-term interests include network security, signal processing and reliable machine learning.
 
-<!-- Divider -->
-
-<p align="center">
-  <img 
-    src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=20&duration=1500&pause=999999999&repeat=false&color=60A3BC&center=true&vCenter=true&width=700&height=60&lines=FEATURED+PROJECTS" 
-    alt="FEATURED PROJECTS"
-  />
-</p>
-
-<p align="center">
-  <a href="https://github.com/ZedParsa/CCNA">
-    <img src="https://img.shields.io/badge/CCNA_Notes-1e1e1e?style=for-the-badge&logo=cisco&logoColor=60A3BC&labelColor=0a3d62&color=0a3d62" />
-  </a>
-  <a href="https://github.com/ZedParsa/Extra-Notes">
-    <img src="https://img.shields.io/badge/Extra_Notes-1e1e1e?style=for-the-badge&logo=readthedocs&logoColor=60A3BC&labelColor=0a3d62&color=0a3d62" />
-  </a>
-</p>
-
-
-
-<p align="center"><sub>█▓▒░░░░░░░░░░░░░░░░░░░░░░░▒▓█</sub></p>
-
-
-
-<!-- === ROW 2: Streak + Activity Graph === -->
-
-<p align="center">
-  <img width="880" src="https://github-readme-activity-graph.vercel.app/graph?username=ZedParsa&bg_color=1e1e1e&color=60A3BC&line=60A3BC&point=60A3BC&area=true&hide_border=true" />
-</p>
-
-<!-- Divider -->
-<p align="center"><sub>█▓▒░░░░░░░░░░░░░░░░░░░░░░░▒▓█</sub></p>
-
-<p align="center">
-  <a href="https://t.me/zedparsa">
-    <img src="https://img.shields.io/badge/Telegram-1e1e1e?style=for-the-badge&logo=telegram&logoColor=60A3BC&labelColor=0a3d62&color=0a3d62" />
-  </a>
-  <a href="mailto:parsaakarimian@gmail.com">
-    <img src="https://img.shields.io/badge/Email-1e1e1e?style=for-the-badge&logo=gmail&logoColor=60A3BC&labelColor=0a3d62&color=0a3d62" />
-  </a>
-  <a href="https://github.com/ZedParsa">
-    <img src="https://img.shields.io/badge/GitHub-1e1e1e?style=for-the-badge&logo=github&logoColor=60A3BC&labelColor=0a3d62&color=0a3d62" />
-  </a>
-</p>
-
-<!-- Divider -->
-<p align="center"><sub>█▓▒░░░░░░░░░░░░░░░░░░░░░░░▒▓█</sub></p>
-
-<!-- FOOTER GIF -->
-<div align="center">
-  <img src="https://media.tenor.com/zzntm2_9B3gAAAAC/hacker.gif" alt="Hacker GIF" width="1000" />
-</div>
+<!-- Add only reviewed projects with working links and a precise statement of your contribution. -->
